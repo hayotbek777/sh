@@ -1,0 +1,271 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff7fa;
+  color: #593c4a;
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+nav {
+  height: 85px;
+  max-width: 1080px;
+  margin: auto;
+  padding: 0 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f5e3ea;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  color: #593c4a;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+#musicToggle {
+  border: 1px solid #f0cbd9;
+  background: white;
+  color: #bd668b;
+  border-radius: 30px;
+  padding: 11px 16px;
+}
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.subtitle {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #c58ca4;
+  font-weight: 700;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+h1 {
+  font-size: clamp(55px, 9vw, 100px);
+  margin: 28px 0 20px;
+}
+
+em {
+  color: #e879a4;
+}
+
+.hero p {
+  color: #987b88;
+  line-height: 2;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+.main-btn {
+  background: #df83a7;
+  color: white;
+  border: none;
+  padding: 16px 30px;
+  border-radius: 40px;
+  box-shadow: 0 12px 28px #e8a9c066;
+  transition: .3s;
+}
+
+.main-btn:hover {
+  transform: translateY(-4px);
+  background: #ce6f96;
+}
+
+.scroll {
+  margin-top: 90px;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #bd9eac;
+}
+
+.letter, .reasons {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: clamp(36px, 5vw, 55px);
+  margin: 20px 0 40px;
+}
+
+.paper {
+  max-width: 650px;
+  margin: auto;
+  padding: 45px;
+  background: white;
+  border: 1px solid #f4dce6;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 20px 60px #d99ab220;
+}
+
+.seal {
+  margin-left: auto;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: #f8dce7;
+  border-radius: 50%;
+  color: #d66f99;
+}
+
+.paper h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  color: #bd6489;
+  margin: 20px 0;
+}
+
+.paper p {
+  font-family: 'Playfair Display', serif;
+  color: #765966;
+  font-size: 17px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.signature {
+  text-align: right;
+  color: #c46e91;
+  line-height: 1.8;
+  margin-top: 25px;
+}
+
+.signature strong {
+  font-size: 20px;
+}
+
+.cards {
+  max-width: 950px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  padding: 35px 20px;
+  background: white;
+  border: 1px solid #f6e4eb;
+  border-radius: 15px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 35px #d99ab220;
+}
+
+.card span {
+  font-size: 30px;
+  color: #e38eae;
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  margin: 15px 0;
+}
+
+.card p {
+  color: #987b88;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ending {
+  text-align: center;
+  padding: 90px 20px;
+  border-top: 1px solid #f4e3e9;
+}
+
+.big-heart {
+  font-size: 65px;
+  color: #e58eae;
+  animation: pulse 1.8s infinite;
+}
+
+.ending p {
+  color: #987b88;
+  margin: 15px;
+}
+
+#backTop {
+  background: none;
+  border: none;
+  color: #c66f93;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #b99aa8;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  color: #e78eae;
+  pointer-events: none;
+  animation: floatUp linear forwards;
+  z-index: 5;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  15% { opacity: .7; }
+  100% {
+    transform: translateY(-110vh) rotate(25deg);
+    opacity: 0;
+  }
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.15); }
+}
+
+@media(max-width:650px) {
+  nav { height: 70px; }
+  .logo { font-size: 18px; }
+  .cards { grid-template-columns: 1fr; }
+  .paper { padding: 25px; }
+  .paper p { font-size: 15px; }
+  .hero { min-height: 580px; }
+}
